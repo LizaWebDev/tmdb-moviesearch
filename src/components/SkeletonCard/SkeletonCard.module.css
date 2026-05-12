@@ -1,0 +1,12 @@
+.card {
+    width: 200px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.info {
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}

@@ -1,0 +1,22 @@
+.welcome {
+    height: 50vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border-radius: 8px;
+    margin-bottom: 32px;
+}
+
+.welcomeOverlay {
+    background: rgba(0,0,0,0.6);
+    padding: 32px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.section {
+    margin-top: 32px;
+}

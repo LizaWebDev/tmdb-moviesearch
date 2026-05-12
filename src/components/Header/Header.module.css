@@ -1,0 +1,32 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    background-color: var(--bg);
+    border-bottom: 1px solid rgba(128, 128, 128, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logoImg {
+    height: 40px;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav a {
+    color: var(--text);
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: #1976d2;
+    text-decoration: underline;
+}
